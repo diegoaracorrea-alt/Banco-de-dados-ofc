@@ -1,0 +1,32 @@
+{
+ "paginas": 160,
+ "pdfs": {
+  "https://sites.uel.br/vestibular/wp-content/uploads/2026/12/Res_Cepe_115_2026_datas-V2028.pdf": {
+   "texto": "Divulgação das Datas das Provas Vestibular UEL 2028",
+   "pagina": "https://www.cops.uel.br/"
+  },
+  "https://sites.uel.br/vestibular/wp-content/uploads/2026/11/V28_lista_obras.pdf": {
+   "texto": "Lista de obras literárias para o Vestibular UEL 2028",
+   "pagina": "https://www.cops.uel.br/"
+  },
+  "https://www.cops.uel.br/vestibular/2027/resultado_1a_fase/edital.pdf": {
+   "texto": "Edital",
+   "pagina": "https://www.cops.uel.br/vestibular/2027/resultado_1a_fase/index.html"
+  }
+ },
+ "erros": [
+  [
+   "https://sites.uel.br/vestibular/",
+   "HTTPError('403 Client Error: Forbidden for url: https://sites.uel.br/vestibular/')"
+  ],
+  [
+   "https://sites.uel.br/vestibular/vest-2026/",
+   "HTTPError('403 Client Error: Forbidden for url: https://sites.uel.br/vestibular/vest-2026/')"
+  ],
+  [
+   "https://www.cops.uel.br/v2/Selecao/DetalharSelecao/Selecao/143",
+   "robots"
+  ]
+ ],
+ "fila_restante": 0
+}

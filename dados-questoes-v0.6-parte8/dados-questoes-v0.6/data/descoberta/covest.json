@@ -1,0 +1,19 @@
+{
+ "paginas": 1,
+ "pdfs": {},
+ "erros": [
+  [
+   "https://www.covest.com.br/danca2020",
+   "HTTPError('404 Client Error: Not Found for url: https://www.covest.com.br/danca2020')"
+  ],
+  [
+   "https://www.covest.com.br/musica2019",
+   "HTTPError('404 Client Error: Not Found for url: https://www.covest.com.br/musica2019')"
+  ],
+  [
+   "https://www.covest.com.br/danca2019",
+   "HTTPError('404 Client Error: Not Found for url: https://www.covest.com.br/danca2019')"
+  ]
+ ],
+ "fila_restante": 0
+}
