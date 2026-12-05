@@ -116,6 +116,7 @@ class Questao(BaseModel):
     alertas: list[str] = Field(default_factory=list)
     classificacao: Optional[Classificacao] = None
     status_validacao: StatusValidacao = StatusValidacao.PENDENTE
+    resolucao: Optional[str] = None          # resolução comentada (passo a passo + por que as outras estão erradas)
 
     # ---------- utilidades ----------
     def hash_conteudo(self) -> str:

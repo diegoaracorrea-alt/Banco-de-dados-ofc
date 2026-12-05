@@ -1,4 +1,4 @@
-# banco-questoes — v0.6
+# banco-questoes — v0.7
 
 Pipeline de coleta, extração, estruturação, gabarito, classificação e auditoria de questões de vestibulares.
 
@@ -16,6 +16,23 @@ Pipeline de coleta, extração, estruturação, gabarito, classificação e audi
 | Autorais (modelos) | 79.286 | 79.286 | separadas como `banca=AUTORAL` |
 
 Questões oficiais: **21.526** (eram 11.060 na v0.5).
+
+### Resoluções e classificação das autorais (v0.7)
+- **79.286 questões autorais com resolução comentada** (`questao.resolucao`, origem `regra:modelo_gerador`):
+  `src/bq/gerar/resolucoes.py` tem um resolvedor por modelo (todos os 115). Ele relê os dados do enunciado,
+  refaz a conta passo a passo e, quando o erro é identificável, explica o engano de cada distrator
+  ("somou as porcentagens", "esqueceu de converter W para kW"...). Associações e fatos: confere par a par e diz,
+  para cada alternativa errada, qual é o par correto.
+  **Garantia:** o resolvedor só devolve texto se a resposta recalculada for exatamente a alternativa do gabarito
+  (teste `tests/test_resolucoes.py`); nos 79.286 casos houve 100% de concordância.
+- Itens Certo/Errado: a questão-base de cada item é reconstruída (mesma semente 2027 da geração) e a resolução
+  termina com "Item CERTO/ERRADO" e, no errado, onde está o erro.
+- **Classificação ampliada** (`classificacao` + `classificacao_habilidade`): competência e habilidade da Matriz de
+  Referência do ENEM (47 habilidades cadastradas em `habilidade`), tipo de raciocínio (cálculo, conceito,
+  memorização, interpretação, modelagem) e pré-requisitos, por regra fixa por modelo (`gerar/classificacao_autoral.py`,
+  confiança 0,8). As 10.312 oficiais com disciplina conhecida também ganharam registro de classificação.
+- Oficiais (21,5 mil) ainda **sem** resolução: exigem modelo de IA via API (estimativa: US$ 10–25 com Haiku 5.5 em
+  lote, incluindo conferência contra o gabarito oficial). Aguardando autorização/chave.
 
 ### Extrator genérico (v0.6)
 `src/bq/extract/generico.py` atende provas com "01." / "01 -" / "Questão 01" e alternativas "A)" ou somatória
@@ -79,10 +96,12 @@ psql -d bq -f sql/003_resposta_numerica.sql            # tipo B do PAS
 python src/bq/lote_pas.py && python src/bq/carga_pas.py   # PAS/UnB (usa data/pas/selecao.json)
 python src/bq/lote_ita.py && python src/bq/carga_ita.py   # ITA (usa data/selecao_ita.json)
 python src/bq/carga_certo_errado.py
+psql -d bq -f sql/004_resolucao_habilidades.sql
+python src/bq/gerar/resolver_autorais.py && python src/bq/db/carga_classificacao.py data/autorais/*.jsonl data/jsonl/*.jsonl
 python -m bq.collector.rastreador uece www.cev.uece.br https://www.cev.uece.br/category/vestibular/
 python src/bq/fontes_uece.py && python -m bq.collector.baixar_lista UECE urls.txt && python src/bq/lote_uece.py
 python src/bq/lote_uem.py && python src/bq/lote_ufpr.py && python src/bq/carga_lotes.py uece uem ufpr                   # itens Certo/Errado autorais
 python benchmark/comparar_referencia.py <ref.jsonl> 2024 "<prova>,<gabarito>,1" "<prova>,<gabarito>,2"
-pytest -q                                             # 19 testes (BQ_TEST_DSN para incluir o PostgreSQL)
+pytest -q                                             # 21 testes (BQ_TEST_DSN para incluir o PostgreSQL)
 ```
 Banco pronto: `gunzip -c bq_dump.sql.gz | psql -d bq`.
