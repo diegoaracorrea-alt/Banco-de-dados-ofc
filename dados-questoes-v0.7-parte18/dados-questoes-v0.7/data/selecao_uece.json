@@ -1,0 +1,3836 @@
+[
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/geohistg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/biologiag1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/espanholg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/francesg1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/inglesg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/matematicag1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/portuguesg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefbiologiaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeflinguasf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefmatematicaf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefportuguesf2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdeffisquif2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabdefgeohisf2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/prova_ingles_g1fase1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/gabarito_definitivo_ingf1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabarito_definitivo_espf1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabarito_definitivo_fraf1.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2010,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2010/05/05/vestibular-20102-geral/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/prova_espanhol_g1fase1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/gabarito_definitivo_ingf1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabarito_definitivo_espf1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabarito_definitivo_fraf1.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/v20111geohistg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111biologiag1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/v20111espanholg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111francesg1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111inglesg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111matematicag1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111portuguesg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20111gabpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2011,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2010/08/03/vestibular-20111/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20111fase1gab1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/20111gabdefbio.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20111gabdefesp.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20111gabdeffra.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20111gabdefing.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20111gabdefmat.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20111gabdefpor.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20111gabdeffisqui.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20111gabdefgeohist.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20111fase1gabdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2biologiag1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2espanholg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2francesg1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2inglesg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2matematicag1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2011,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2011/02/10/vestibular-20112/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/20112f2portuguesg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v2011.2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121biologiag1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121espanholg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121francesg1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121inglesg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121matematicag1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121portuguesg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/20121gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2011/08/08/vestibular-20121/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20121fase1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabofdefvtb2012.1.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20122fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20122geohistg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20122biologiag1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/v20122espanholg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20122francesg1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20122inglesg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20122matematicag1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20122portuguesg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2012,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2012/02/06/vestibular-20122/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20122f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131fisquif2g1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131geohistf2g1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131biologiag1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131espanholg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131francesg1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131inglesg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131matematicag1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20131portuguesg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2013.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2012/07/09/vestibular-20131/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/f1vtb20131gab1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabofdefvtb20131.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2013,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2013/02/25/vestibular-20132/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vbt2013.2f1gab1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabofdefvtb2013.2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2geohistg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb14.1f2gabofdefd2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2013/07/29/vestibular-20141/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20141f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20141gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2frang1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f2porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20142f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2014,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2014/01/31/vestibular-20142-da-uece/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2014.2f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2014.2f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2014,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2014/05/07/vestibular-especial-para-ingresso-em-cursos-de-graduacao-a-distancia-2014/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/provagab1uab2014.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/gabpreuab2014.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151f2espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151f2frang1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151f2ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151f2portg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb2015.1gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2015.1gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2014/08/28/vestibular-20151/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151gab1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20151gabofpref1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152geohistg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f2portg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20152gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2015,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2015/03/13/vestibular-20152/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20152f1gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20162f2d2fisquig1..pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20162f2d2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161f2d1biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161f2d1espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161f2d1frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161f2d1ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161f2d1matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161f2d1porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20161gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2015/08/20/vestibular-20161/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20161f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabofpref1vtb20161.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2fisquig1..pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2gabofdeff2d2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2fase1espg1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2f1gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2016/03/04/vestibular-20162/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2016.2f1gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2016,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2016/09/21/vestibular-especial-para-cursos-de-licenciatura-plena-e-de-bacharelado-na-modalidade-a-distancia-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbuab2016g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbuab2016gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1linguainglesasupg1.pdf",
+  "fase": 2,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2supgabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d1gabofdef.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f2d2gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2016/07/28/vestibular-20171/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2017.1f1gabofdef.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1ing1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2017,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2017/03/02/vestibular-20172/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20172f1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtb20181d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2017/09/21/vestibular-20181/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20181f1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182gabofpred2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f2gabofpred1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2018/03/16/vestibular-20182/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20182f1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2018/03/22/vestibular-especial-mombaca-2018-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacaf2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d2.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2018/03/22/vestibular-especial-mombaca-2018-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacaf2porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d2.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2018/03/22/vestibular-especial-mombaca-2018-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacaf2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d2.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2018/03/22/vestibular-especial-mombaca-2018-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacaf2geohistg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmombacagabofpref2d2.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2018,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2018/03/22/vestibular-especial-mombaca-2018-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmonbacag1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbmonbacagabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d1biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d1espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d1frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d1ingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d1matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f2d1porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-definitivo-FASE-2-DIA-1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/GABARITO-DEFINITIVO-FASE-2-DIA-2.pdf"
+  ],
+  "definitivo": true
+ },
+ {
+  "ano": 2019,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2018/08/03/vestibular-20191/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20191f1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2espg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2frag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2ing1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2porg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb2019f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2019,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/02/15/vestibular-20192/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/vtb20192f1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1lespg1.pdf",
+  "fase": 2,
+  "disc": "ESPANHOL",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1lfrag1.pdf",
+  "fase": 2,
+  "disc": "FRANCES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1lingg1.pdf",
+  "fase": 2,
+  "disc": "INGLES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1lporg1.pdf",
+  "fase": 2,
+  "disc": "PORTUGUES",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb2020.1f2d1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2019/08/01/vestibular-20201/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20201f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20201f1gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d2.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2019/09/09/vestibular-20202/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/vtb20202f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/gabofpre2020.2f1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2020,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/2019/12/26/vestibular-especial-para-ingresso-em-cursos-de-graduacao-na-modalidade-a-distancia-2020/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbuab2020g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2021/09/vtbuab2020gabofpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211biof2gab1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211espf2gab1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211fraf2gab1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211ingf2gab1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211porf2gab1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211matf2gab1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d2gab.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/02/v20211f2d1gab.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2021,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/02/01/vestibular-20211/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2021/09/v20211f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2021/09/v20211f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2fisquig1-1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2geohisg1-1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2filsocg1-1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2biog1-1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2espg1-1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2frag1-1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2ingg1-1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2porg1-1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f2d2gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/2021/08/12/vestibular-20221/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f1g1-1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads//2022/02/vtb20221f1gabofpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2heohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/2022/02/18/vestibular-2022-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/06/v20222f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2022,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-especial-2022/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/08/vtbesp2022gab1-1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/08/vtbesp2022gabpre-1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d1biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d1espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d1frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d1ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d1porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231f2d1matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/vtb20231fdd2gabofpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2022/12/gabofpref2d1.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/home/concursos-servicos/vestibular-2023-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2022/11/vtb20231f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2022/11/vtb20231f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/05/v20232f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2023-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/04/vtb20232f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/04/vtb20232f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2023,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/vestibularespecial2023/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/07/vtbesp2023g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/07/gabofprevtbesp2023.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-1-FILOSOFIA-E-SOCIOLOGIA-2024.1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-1-FISICA-E-QUIMICA-2024.1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-1-GEOGRAFIA-E-HISTORIA-2024.1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/GABARITO-DIA-2-2024.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2023/12/v20241f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20241/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2023/11/vtb20241f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2023/11/vtb20241f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/05/vtb20242f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular-2024-2/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/04/vtb2024f1gab1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/04/vtb20242f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2024,
+  "sem": "Evestibulares",
+  "pagina": "https://www.cev.uece.br/vestibularespecial2024/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-1-EAD-2024.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-PRELIMINAR-EAD-2024.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-1-FILOSOFIA-E-SOCIOLOGIA-2025.1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-1-FISICA-E-QUIMICA-2025.1-Salvo-Automaticamente.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-1-GEOGRAFIA-E-HISTORIA-2025.1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/GABARITO-DIA-2-2025.1.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2024/12/v20251f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular-2025-1/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2024/11/20251f1gab1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2024/11/20251f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d2gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/05/vtb20252f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2025,
+  "sem": "2",
+  "pagina": "https://www.cev.uece.br/vestibular20252/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/04/v20252f1.g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/04/v2025v2f1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/12/v20261filsocg1.pdf",
+  "fase": 2,
+  "disc": "FILOSOFIA E SOCIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/12/v20261fisquig1.pdf",
+  "fase": 2,
+  "disc": "FISICA E QUIMICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/12/v20261geohisg1.pdf",
+  "fase": 2,
+  "disc": "GEOGRAFIA E HISTORIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1biog1.pdf",
+  "fase": 2,
+  "disc": "BIOLOGIA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1espg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA ESPANHOLA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1frag1.pdf",
+  "fase": 2,
+  "disc": "LINGUA FRANCESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1ingg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA INGLESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1porg1.pdf",
+  "fase": 2,
+  "disc": "LINGUA PORTUGUESA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1matg1.pdf",
+  "fase": 2,
+  "disc": "MATEMATICA",
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/12/v202161gabpre.pdf",
+   "https://www.cev.uece.br/wp-content/uploads/2025/11/v20261f2d1gabpre.pdf"
+  ],
+  "definitivo": false
+ },
+ {
+  "ano": 2026,
+  "sem": "1",
+  "pagina": "https://www.cev.uece.br/vestibular20261/",
+  "prova": "https://www.cev.uece.br/wp-content/uploads/2025/10/vtb20261f1g1.pdf",
+  "fase": 1,
+  "disc": null,
+  "gabaritos": [
+   "https://www.cev.uece.br/wp-content/uploads/2025/10/vtb20261f1gabpre.pdf"
+  ],
+  "definitivo": false
+ }
+]

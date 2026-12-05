@@ -1,0 +1,571 @@
+[
+ {
+  "prova": "pas/arquivos/8C36DF6589D1F5827B9A1D75925A2DFD1E93E07956FD0047D440518F16CF85A9.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 90,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   10,
+   10,
+   100
+  ],
+  "viu_parte": true,
+  "certo_errado": 78,
+  "multipla_escolha": 9,
+  "discursivo_ignorado": 1,
+  "resposta_numerica": 2,
+  "validadas": 79,
+  "prova": "pas/arquivos/985_PAS1_001_01.pdf",
+  "periodo": "2024_2026",
+  "etapa": "1",
+  "ano": 2024,
+  "n": 89,
+  "jsonl": "data/jsonl/pas_2024_2026_e1.jsonl"
+ },
+ {
+  "prova": "pas/arquivos/48B17685172314A131B0F2AEF53D49308E9273463D3F9A682CFF623D664BBFF2.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": false,
+  "certo_errado": 98,
+  "multipla_escolha": 7,
+  "resposta_numerica": 4,
+  "discursivo_ignorado": 1,
+  "validadas": 99,
+  "prova": "pas/arquivos/16F58C417517547B908FFA1C977F7F59DCDAE735E58703DA0945387C5586FA5B.pdf",
+  "periodo": "2024_2026",
+  "etapa": "3",
+  "ano": 2026,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2024_2026_e3.jsonl"
+ },
+ {
+  "itens_lidos": 90,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   10,
+   10,
+   100
+  ],
+  "viu_parte": true,
+  "certo_errado": 80,
+  "multipla_escolha": 6,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 85,
+  "prova": "pas/arquivos/882_PAS1_001_01.pdf",
+  "periodo": "2023_2025",
+  "etapa": "1",
+  "ano": 2023,
+  "n": 89,
+  "jsonl": "data/jsonl/pas_2023_2025_e1.jsonl"
+ },
+ {
+  "itens_lidos": 100,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   10,
+   10,
+   110
+  ],
+  "viu_parte": true,
+  "certo_errado": 92,
+  "multipla_escolha": 7,
+  "discursivo_ignorado": 1,
+  "validadas": 85,
+  "prova": "pas/arquivos/986_PAS2_001_01.pdf",
+  "periodo": "2023_2025",
+  "etapa": "2",
+  "ano": 2024,
+  "n": 99,
+  "jsonl": "data/jsonl/pas_2023_2025_e2.jsonl"
+ },
+ {
+  "prova": "pas/arquivos/501CCB9E833CB47424F334656B25C3A7C6689C2A10E18050F6970BBFA22CAA2C.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": false,
+  "certo_errado": 104,
+  "resposta_numerica": 2,
+  "multipla_escolha": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 96,
+  "prova": "pas/arquivos/077536BBBF4035671C6EB262F8C83C123E682EE187680C35F7E0E1369F1C024C.pdf",
+  "periodo": "2023_2025",
+  "etapa": "3",
+  "ano": 2025,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2023_2025_e3.jsonl"
+ },
+ {
+  "itens_lidos": 90,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   10,
+   10,
+   100
+  ],
+  "viu_parte": true,
+  "certo_errado": 78,
+  "multipla_escolha": 7,
+  "resposta_numerica": 4,
+  "discursivo_ignorado": 1,
+  "validadas": 81,
+  "prova": "pas/arquivos/760_PAS1_001_01.pdf",
+  "periodo": "2022_2024",
+  "etapa": "1",
+  "ano": 2022,
+  "n": 89,
+  "jsonl": "data/jsonl/pas_2022_2024_e1.jsonl"
+ },
+ {
+  "itens_lidos": 100,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   10,
+   10,
+   110
+  ],
+  "viu_parte": true,
+  "certo_errado": 86,
+  "multipla_escolha": 11,
+  "discursivo_ignorado": 1,
+  "resposta_numerica": 2,
+  "validadas": 90,
+  "prova": "pas/arquivos/883_PAS2_001_01.pdf",
+  "periodo": "2022_2024",
+  "etapa": "2",
+  "ano": 2023,
+  "n": 99,
+  "jsonl": "data/jsonl/pas_2022_2024_e2.jsonl"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": true,
+  "certo_errado": 96,
+  "multipla_escolha": 10,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 101,
+  "prova": "pas/arquivos/987_PAS3_001_01.pdf",
+  "periodo": "2022_2024",
+  "etapa": "3",
+  "ano": 2024,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2022_2024_e3.jsonl"
+ },
+ {
+  "prova": "pas/arquivos/637_PAS1_001_01.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 90,
+  "itens_gabarito": 90,
+  "corridas_gabarito": [
+   90
+  ],
+  "viu_parte": true,
+  "certo_errado": 80,
+  "multipla_escolha": 8,
+  "resposta_numerica": 2,
+  "validadas": 74,
+  "prova": "pas/arquivos/637_PAS1_002_01.pdf",
+  "periodo": "2021_2023",
+  "etapa": "1",
+  "ano": 2021,
+  "n": 90,
+  "jsonl": "data/jsonl/pas_2021_2023_e1.jsonl"
+ },
+ {
+  "itens_lidos": 100,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   10,
+   10,
+   110
+  ],
+  "viu_parte": true,
+  "certo_errado": 88,
+  "multipla_escolha": 8,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 81,
+  "prova": "pas/arquivos/761_PAS2_001_01.pdf",
+  "periodo": "2021_2023",
+  "etapa": "2",
+  "ano": 2022,
+  "n": 99,
+  "jsonl": "data/jsonl/pas_2021_2023_e2.jsonl"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": true,
+  "certo_errado": 94,
+  "multipla_escolha": 10,
+  "resposta_numerica": 5,
+  "discursivo_ignorado": 1,
+  "validadas": 97,
+  "prova": "pas/arquivos/884_PAS3_001_01.pdf",
+  "periodo": "2021_2023",
+  "etapa": "3",
+  "ano": 2023,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2021_2023_e3.jsonl"
+ },
+ {
+  "itens_lidos": 90,
+  "itens_gabarito": 90,
+  "corridas_gabarito": [
+   90
+  ],
+  "viu_parte": false,
+  "certo_errado": 78,
+  "multipla_escolha": 8,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 83,
+  "prova": "pas/arquivos/570_PAS1_002_01.pdf",
+  "periodo": "2020_2022",
+  "etapa": "1",
+  "ano": 2020,
+  "n": 89,
+  "jsonl": "data/jsonl/pas_2020_2022_e1.jsonl"
+ },
+ {
+  "prova": "pas/arquivos/570_PAS1_001_01.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "prova": "pas/arquivos/638_PAS2_001_01.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 100,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   100
+  ],
+  "viu_parte": true,
+  "certo_errado": 84,
+  "multipla_escolha": 12,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 89,
+  "prova": "pas/arquivos/638_PAS2_002_01.pdf",
+  "periodo": "2020_2022",
+  "etapa": "2",
+  "ano": 2021,
+  "n": 99,
+  "jsonl": "data/jsonl/pas_2020_2022_e2.jsonl"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": true,
+  "certo_errado": 95,
+  "multipla_escolha": 9,
+  "discursivo_ignorado": 1,
+  "resposta_numerica": 5,
+  "validadas": 100,
+  "prova": "pas/arquivos/762_PAS3_001_01.pdf",
+  "periodo": "2020_2022",
+  "etapa": "3",
+  "ano": 2022,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2020_2022_e3.jsonl"
+ },
+ {
+  "prova": "pas/arquivos/564_PAS2_001_01.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 100,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   100
+  ],
+  "viu_parte": false,
+  "certo_errado": 86,
+  "multipla_escolha": 10,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 93,
+  "prova": "pas/arquivos/564_PAS2_002_01.pdf",
+  "periodo": "2019_2021",
+  "etapa": "2",
+  "ano": 2020,
+  "n": 99,
+  "jsonl": "data/jsonl/pas_2019_2021_e2.jsonl"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   110
+  ],
+  "viu_parte": true,
+  "certo_errado": 95,
+  "multipla_escolha": 9,
+  "resposta_numerica": 5,
+  "discursivo_ignorado": 1,
+  "validadas": 90,
+  "prova": "pas/arquivos/639_PAS3_002_01.pdf",
+  "periodo": "2019_2021",
+  "etapa": "3",
+  "ano": 2021,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2019_2021_e3.jsonl"
+ },
+ {
+  "prova": "pas/arquivos/639_PAS3_001_01.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 90,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   10,
+   10,
+   100
+  ],
+  "viu_parte": false,
+  "certo_errado": 81,
+  "multipla_escolha": 5,
+  "discursivo_ignorado": 1,
+  "resposta_numerica": 3,
+  "validadas": 84,
+  "prova": "pas/arquivos/405_PAS1_001_01.pdf",
+  "periodo": "2018_2020",
+  "etapa": "1",
+  "ano": 2018,
+  "n": 89,
+  "jsonl": "data/jsonl/pas_2018_2020_e1.jsonl"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   110
+  ],
+  "viu_parte": false,
+  "certo_errado": 96,
+  "multipla_escolha": 8,
+  "resposta_numerica": 5,
+  "discursivo_ignorado": 1,
+  "validadas": 101,
+  "prova": "pas/arquivos/565_PAS3_002_01.pdf",
+  "periodo": "2018_2020",
+  "etapa": "3",
+  "ano": 2020,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2018_2020_e3.jsonl"
+ },
+ {
+  "prova": "pas/arquivos/565_PAS3_001_01.pdf",
+  "pulado": "parte1_ou_capa"
+ },
+ {
+  "itens_lidos": 81,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   10,
+   10,
+   100
+  ],
+  "viu_parte": false,
+  "certo_errado": 74,
+  "multipla_escolha": 4,
+  "discursivo_ignorado": 2,
+  "resposta_numerica": 1,
+  "validadas": 16,
+  "prova": "pas/arquivos/PAS1313_001_01_Reduzido.pdf",
+  "periodo": "2017_2019",
+  "etapa": "1",
+  "ano": 2017,
+  "n": 79,
+  "jsonl": "data/jsonl/pas_2017_2019_e1.jsonl"
+ },
+ {
+  "itens_lidos": 100,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   10,
+   10,
+   110
+  ],
+  "viu_parte": false,
+  "certo_errado": 89,
+  "multipla_escolha": 7,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 83,
+  "prova": "pas/arquivos/406_PAS2_001_01.pdf",
+  "periodo": "2017_2019",
+  "etapa": "2",
+  "ano": 2018,
+  "n": 99,
+  "jsonl": "data/jsonl/pas_2017_2019_e2.jsonl"
+ },
+ {
+  "itens_lidos": 76,
+  "itens_gabarito": 100,
+  "corridas_gabarito": [
+   10,
+   10,
+   100
+  ],
+  "viu_parte": true,
+  "certo_errado": 69,
+  "multipla_escolha": 4,
+  "discursivo_ignorado": 1,
+  "resposta_numerica": 2,
+  "validadas": 53,
+  "prova": "pas/arquivos/PAS1247_001_01.pdf",
+  "periodo": "2016_2018",
+  "etapa": "1",
+  "ano": 2016,
+  "n": 75,
+  "jsonl": "data/jsonl/pas_2016_2018_e1.jsonl"
+ },
+ {
+  "itens_lidos": 89,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   10,
+   10,
+   110
+  ],
+  "viu_parte": false,
+  "certo_errado": 75,
+  "discursivo_ignorado": 2,
+  "resposta_numerica": 3,
+  "multipla_escolha": 9,
+  "validadas": 13,
+  "prova": "pas/arquivos/PAS2314_001_01_Reduzido.pdf",
+  "periodo": "2016_2018",
+  "etapa": "2",
+  "ano": 2017,
+  "n": 87,
+  "jsonl": "data/jsonl/pas_2016_2018_e2.jsonl"
+ },
+ {
+  "itens_lidos": 110,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": false,
+  "certo_errado": 98,
+  "multipla_escolha": 9,
+  "discursivo_ignorado": 1,
+  "resposta_numerica": 2,
+  "validadas": 98,
+  "prova": "pas/arquivos/407_PAS3_001_01.pdf",
+  "periodo": "2016_2018",
+  "etapa": "3",
+  "ano": 2018,
+  "n": 109,
+  "jsonl": "data/jsonl/pas_2016_2018_e3.jsonl"
+ },
+ {
+  "itens_lidos": 87,
+  "itens_gabarito": 110,
+  "corridas_gabarito": [
+   10,
+   10,
+   110
+  ],
+  "viu_parte": true,
+  "certo_errado": 78,
+  "multipla_escolha": 5,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 1,
+  "validadas": 30,
+  "prova": "pas/arquivos/PAS2248_001_01.pdf",
+  "periodo": "2015_2017",
+  "etapa": "2",
+  "ano": 2016,
+  "n": 86,
+  "jsonl": "data/jsonl/pas_2015_2017_e2.jsonl"
+ },
+ {
+  "itens_lidos": 135,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": false,
+  "certo_errado": 92,
+  "multipla_escolha": 11,
+  "resposta_numerica": 4,
+  "discursivo_ignorado": 1,
+  "sem_gabarito": 27,
+  "validadas": 2,
+  "prova": "pas/arquivos/PAS3315_001_02_Reduzido.pdf",
+  "periodo": "2015_2017",
+  "etapa": "3",
+  "ano": 2017,
+  "n": 107,
+  "jsonl": "data/jsonl/pas_2015_2017_e3.jsonl"
+ },
+ {
+  "itens_lidos": 96,
+  "itens_gabarito": 120,
+  "corridas_gabarito": [
+   10,
+   10,
+   120
+  ],
+  "viu_parte": true,
+  "certo_errado": 82,
+  "multipla_escolha": 9,
+  "resposta_numerica": 3,
+  "discursivo_ignorado": 2,
+  "validadas": 8,
+  "prova": "pas/arquivos/PAS3249_001_01.pdf",
+  "periodo": "2014_2016",
+  "etapa": "3",
+  "ano": 2016,
+  "n": 94,
+  "jsonl": "data/jsonl/pas_2014_2016_e3.jsonl"
+ }
+]
