@@ -38,8 +38,9 @@ def br(x, casas=2):
 
 def num(s):
     """Valor numérico do início da alternativa (aceita 'R$ ', espaço de milhar e vírgula decimal)."""
-    m = re.match(r"^(?:R\$\s)?(\d{1,3}(?:\s\d{3})*|\d+)(?:,(\d+))?", s)
-    return float(m.group(1).replace(" ", "") + ("." + m.group(2) if m.group(2) else ""))
+    m = re.match(r"^(?:R\$\s)?([-−]?)(\d{1,3}(?:\s\d{3})*|\d+)(?:,(\d+))?", s)
+    v = float(m.group(2).replace(" ", "") + ("." + m.group(3) if m.group(3) else ""))
+    return -v if m.group(1) else v
 
 
 def brl(x):
@@ -1029,8 +1030,10 @@ def ef_imc2(r):
 
 
 # ======================================================================= produção em massa
-def produzir(alvo_por_disciplina: int, semente: int = 2026, max_tentativas: int = 400_000):
+def produzir(alvo_por_disciplina: int, semente: int = 2026, max_tentativas: int = 400_000, max_por_modelo: int | None = None):
+    from . import templates2  # noqa: F401  (registra o lote 2 de modelos)
     rnd = random.Random(semente)
+    por_modelo: dict[str, int] = {}
     por_disc: dict[str, list] = {}
     for g in GERADORES:
         por_disc.setdefault(g[0], []).append(g)
@@ -1040,9 +1043,13 @@ def produzir(alvo_por_disciplina: int, semente: int = 2026, max_tentativas: int 
         while n < alvo_por_disciplina and tent < max_tentativas:
             tent += 1
             d_, ass, sub, dif, fn = gens[tent % len(gens)]
+            if max_por_modelo and por_modelo.get(fn.__name__, 0) >= max_por_modelo:
+                if all(por_modelo.get(g[4].__name__, 0) >= max_por_modelo for g in gens):
+                    break
+                continue
             try:
                 res = fn(rnd)
-            except (ZeroDivisionError, ValueError, IndexError):
+            except (ZeroDivisionError, ValueError, IndexError, AttributeError, TypeError):
                 res = None
             if not res:
                 continue
@@ -1057,6 +1064,7 @@ def produzir(alvo_por_disciplina: int, semente: int = 2026, max_tentativas: int 
                 except AttributeError:
                     pass
             vistos.add(chave)
+            por_modelo[fn.__name__] = por_modelo.get(fn.__name__, 0) + 1
             n += 1
             saida.append({"disciplina": disc, "assunto": ass, "subassunto": sub, "dificuldade": dif, "modelo": fn.__name__,
                           "enunciado": enun, "alternativas": alts, "gabarito": gab, "chave": chave})

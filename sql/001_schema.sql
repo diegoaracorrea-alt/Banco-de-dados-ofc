@@ -81,9 +81,9 @@ CREATE TABLE questao (
   id               bigserial PRIMARY KEY,
   codigo           text NOT NULL UNIQUE,                -- ENEM-2023-1-azul-012-ingles
   prova_id         bigint NOT NULL REFERENCES prova(id),
-  numero           smallint NOT NULL CHECK (numero > 0),
+  numero           integer NOT NULL CHECK (numero > 0),
   idioma_variante  text,                                -- ingles | espanhol (ENEM 1–5)
-  tipo             text NOT NULL CHECK (tipo IN ('multipla_escolha','multiplas_respostas','somatoria','certo_errado','discursiva')),
+  tipo             text NOT NULL CHECK (tipo IN ('multipla_escolha','multiplas_respostas','somatoria','certo_errado','discursiva','resposta_numerica')),
   enunciado        text NOT NULL,
   texto_apoio_id   bigint REFERENCES texto_apoio(id),
   pagina_origem    smallint NOT NULL,
@@ -134,7 +134,7 @@ CREATE TABLE questao_midia (
 CREATE TABLE gabarito (
   id           bigserial PRIMARY KEY,
   prova_id     bigint NOT NULL REFERENCES prova(id),
-  numero       smallint NOT NULL,
+  numero       integer NOT NULL,
   idioma_variante text,
   resposta     text,                                      -- NULL se anulada
   anulada      boolean NOT NULL DEFAULT false,

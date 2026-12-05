@@ -82,9 +82,9 @@ fontes:
     banca: ITA
     url_indice: "https://www.vestibular.ita.br/"
     documentos: [prova_1fase, prova_2fase, gabarito]
-    situacao_acesso: nao_verificado
-    restricoes: "Muitas fórmulas e figuras: exigirá rota VLM/OCR de fórmulas"
-    status_integracao: mapeado
+    situacao_acesso: "verificado em 04/12/2026: vestibular.ita.br/provas.htm acessível; robots.txt inexistente (404)"
+    restricoes: "PDFs em LaTeX (acentos soltos, recompostos); fórmulas e figuras vão para revisão humana"
+    status_integracao: "coletado 2008–2026 (1ª fase/objetivas): 1.380 questões, 716 validadas; 2026 e 2018 Português/Química sem extração"
 
   - id: ime
     instituicao: "Instituto Militar de Engenharia"
@@ -126,6 +126,8 @@ fontes:
     banca: UNB
     url_indice: "https://cdn.cebraspe.org.br/pas/arquivos/ (ex.: PAS1247_001_03.pdf)"
     documentos: [caderno_pas_1_2_3, gabarito]
+    api: "https://apis.cebraspe.org.br/cebraspe/pas/subprogramas (lista) e /pas/subprogramas/{periodo}/{etapa}"
+    status_integracao: "PAS 2016–2026 Parte 2 coletada: 2.529 itens (C/E, tipo B numérico, tipo C), 1.911 validados; Parte 1 (línguas) não usada porque o gabarito não identifica a língua"
     situacao_acesso: verificado_web
     restricoes: "Formato Certo/Errado + tipos A/B/C/D: esquema próprio (tipo=certo_errado)"
     status_integracao: mapeado
@@ -161,3 +163,28 @@ datasets_referencia:
   - nome: "Zenodo 8301716"
     url: "https://zenodo.org/records/8301716"
     conteudo: "ENEM 2010–2022 extraído por scripts; código em github.com/wineone/tcc-matheus-lisboa"
+
+  # --- adicionadas em 05/12/2026 (v0.6) ---
+  - id: uece
+    instituicao: Universidade Estadual do Ceará — CEV/UECE
+    url_oficial: https://www.cev.uece.br/
+    documentos: [prova_1fase, provas_2fase_por_disciplina, gabarito_oficial]
+    situacao_acesso: "robots.txt permite; páginas de cada vestibular listam cadernos (Gabarito 1..4) e gabaritos"
+    restricoes: "De 2017.2 em diante só o gabarito PRELIMINAR é publicado na página do evento: essas questões ficam fora da validação (alerta gabarito_preliminar)"
+    status_integracao: "2010–2026 + vestibulares especiais: 8.478 questões (2.020 validadas)"
+  - id: uem
+    instituicao: Universidade Estadual de Maringá — CVU/UEM
+    url_oficial: https://www.vestibular.uem.br/
+    documentos: [caderno_prova_1, pas_etapas, gabarito_definitivo]
+    restricoes: "Somatória (01-02-04-08-16). Anos 2015–2019 (provas por disciplina com gabarito em colunas) não extraídos: atribuição de coluna não confiável"
+    status_integracao: "Vestibular de Verão/Inverno 2020–2026 (Prova 1) e PAS 2020–2026: 1.141 questões (823 validadas)"
+  - id: ufpr_nc
+    instituicao: Universidade Federal do Paraná — NC/UFPR
+    url_oficial: https://servicos.nc.ufpr.br/PortalNC/
+    documentos: [prova_conhecimentos_gerais_com_gabarito_marcado]
+    restricoes: "Só 2022–2027 têm a prova publicada no portal; gabarito definitivo vem marcado (►) na própria prova"
+    status_integracao: "289 questões (237 validadas)"
+  # Verificados e NÃO coletados (05/12/2026): Vunesp/Unesp e UEMG (HTTP 403), Unicamp/Comvest, UERJ, Unioeste,
+  # UENP, UESC, UEFS (robots.txt proíbe tudo), UFRGS, UFG, UEPG, UFAL, UNIR, UEA, UFCG (sem conexão),
+  # UFSC (proxy/certificado), UFU/Unemat/Unicentro/Covest (páginas montadas por JavaScript, sem PDFs no HTML),
+  # UFRN (só provas antigas sem gabarito objetivo localizado), UPE (só 3 provas do SSA 2008–2009).

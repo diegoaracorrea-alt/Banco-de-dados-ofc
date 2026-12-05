@@ -21,6 +21,10 @@ class TipoQuestao(str, Enum):
     SOMATORIA = "somatoria"                      # 01, 02, 04, 08... (UFSC, UEM, UEPG)
     CERTO_ERRADO = "certo_errado"                # Cebraspe / PAS-UnB
     DISCURSIVA = "discursiva"                    # 2ª fase FUVEST, Unicamp, UERJ
+    RESPOSTA_NUMERICA = "resposta_numerica"      # PAS tipo B: resposta é um número
+
+
+BANCAS_4_ALTERNATIVAS = {"UNB", "UECE"}
 
 
 class StatusValidacao(str, Enum):
@@ -143,7 +147,8 @@ class Questao(BaseModel):
     @model_validator(mode="after")
     def _impedir_validacao_indevida(self) -> "Questao":
         if self.status_validacao in (StatusValidacao.VALIDADA, StatusValidacao.APROVADA):
-            probs = self.problemas_estruturais()
+            # nº exato de alternativas é conferido na extração (4 na UnB/UECE, 5 nas demais)
+            probs = self.problemas_estruturais(4 if self.banca in BANCAS_4_ALTERNATIVAS else 5)
             if probs:
                 raise ValueError(
                     f"Questão {self.id} não pode ser {self.status_validacao.value}: {probs}"

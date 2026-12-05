@@ -41,7 +41,8 @@ def carregar(dsn: str, questoes: list[Questao], *, fonte_id: str, url_origem: st
 
         n = 0
         for q in questoes:
-            idioma = "ingles" if q.id.endswith("-ingles") else ("espanhol" if q.id.endswith("-espanhol") else None)
+            suf = q.id.rsplit("-", 1)[-1]
+            idioma = suf if suf in ("ingles", "espanhol", "frances", "alemao", "italiano", "japones", "polones") else None
             apoio_id = None
             if q.texto_apoio:
                 cur.execute("INSERT INTO texto_apoio (prova_id,rotulo,conteudo) VALUES (%s,%s,%s) ON CONFLICT (prova_id,rotulo) DO UPDATE SET conteudo=EXCLUDED.conteudo RETURNING id",
